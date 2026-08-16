@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IPTV Player</string>
+
+    <string name="login_type_label">Login Type</string>
+    <string name="xtream_codes">Xtream Codes</string>
+    <string name="stalker_portal">Stalker Portal</string>
+
+    <string name="server_url_hint">Server / Portal URL</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="mac_address_hint">MAC Address (e.g. 00:1A:79:XX:XX:XX)</string>
+
+    <string name="connect_button">Connect</string>
+    <string name="connecting">Connecting…</string>
+    <string name="login_failed">Login failed. Check your details and try again.</string>
+    <string name="no_channels">No channels returned by server.</string>
+
+    <string name="channels_title">Channels</string>
+</resources>
